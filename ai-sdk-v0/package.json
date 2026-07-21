@@ -1,0 +1,19 @@
+{
+  "name": "ai-sdk-v0",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.17",
+    "@slack/bolt": "^5.0.0",
+    "ai": "^7.0.34",
+    "zod": "^4.4.3"
+  }
+}
