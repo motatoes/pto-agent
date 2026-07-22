@@ -1,0 +1,18 @@
+{
+  "name": "eve-v0",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "eve dev",
+    "build": "eve build",
+    "start": "eve start",
+    "info": "eve info"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.17",
+    "ai": "^7.0.34",
+    "eve": "^0.25.1",
+    "zod": "^4.4.3"
+  }
+}
